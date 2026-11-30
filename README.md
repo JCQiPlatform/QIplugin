@@ -43,7 +43,6 @@ To try a plugin without installing the marketplace, run `claude --plugin-dir`
 followed by its folder from the list above. See each plugin's README for example
 prompts, authentication, and how QI works.
 
-
 ## Links and license
 
 - [QI website](https://qi.dev/)
