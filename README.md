@@ -1,4 +1,4 @@
-# QI for Claude
+# Qi Apps for Claude
 
 **Build secure business apps**
 
@@ -10,7 +10,7 @@ teams and permissions, and shared data across your apps.
 
 ## Available plugins
 
-- [qi](./plugins/qi/README.md) — `./plugins/qi`
+- [qi-apps](./plugins/qi/README.md) — `./plugins/qi`
 
 Each plugin includes QI's remote MCP connection, development and requirements-review
 skills, reference guides, and brand assets. You need a QI account with access to the
@@ -22,7 +22,7 @@ Clone this repository, then run from its root:
 
 ```bash
 claude plugin marketplace add .
-claude plugin install qi@qi-environments
+claude plugin install qi-apps@qi-environments
 ```
 
 Choose the plugin for the environment you want; you do not need to install every

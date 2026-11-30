@@ -1,7 +1,7 @@
 {
-  "name": "qi",
-  "displayName": "QI",
-  "version": "1.0.6",
+  "name": "qi-apps",
+  "displayName": "Qi Apps",
+  "version": "1.0.7",
   "description": "Build secure business apps that share users and data - no coding required.",
   "author": {
     "name": "Cutler IT"

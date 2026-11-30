@@ -1,6 +1,6 @@
-# QI for Claude
+# Qi Apps for Claude
 
-![QI](assets/logo.png)
+![Qi Apps](assets/logo.png)
 
 **Build secure business apps**
 
@@ -34,7 +34,7 @@ If you cloned the marketplace repository, run these commands from its root inste
 
 ```bash
 claude plugin marketplace add .
-claude plugin install qi@qi-environments
+claude plugin install qi-apps@qi-environments
 ```
 
 ## Example prompts
