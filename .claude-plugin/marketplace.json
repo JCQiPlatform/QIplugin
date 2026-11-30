@@ -1,12 +1,12 @@
 {
   "name": "qi-environments",
-  "description": "QI plugins for production and staging business app development.",
+  "description": "Qi Apps plugins for production and staging business app development.",
   "owner": {
     "name": "Cutler IT"
   },
   "plugins": [
     {
-      "name": "qi",
+      "name": "qi-apps",
       "source": "./plugins/qi",
       "description": "Build secure business apps that share users and data - no coding required."
     }
