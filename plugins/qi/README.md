@@ -1,6 +1,6 @@
 # QI for Claude
 
-![QI](assets/logo.svg)
+![QI](assets/logo.png)
 
 **Build secure business apps**
 
@@ -51,6 +51,27 @@ separate confirmation. The plugin uses QI's hosted development environment and
 project-specific tools. DataPack tools expose schemas and additive schema changes,
 without retrieving business records. Generated apps can use QI's sign-in,
 permissions, and shared data services.
+
+## Data and credentials
+
+Claude sends the requirements, project identifiers, source edits, and tool arguments
+needed for your request to QI's declared MCP endpoint. QI stores requirements and
+project files and returns requested project context, source content, build results,
+logs, and preview links. File changes, builds, tests, database migrations and
+deployments run in QI's hosted project environment. Build and test operations can
+execute the project's code and restore its declared dependencies.
+
+Connect through QI's OAuth sign-in. This plugin does not read credentials or list
+environment variables on your computer, and it does not require a local API key.
+QI manages hosted application credentials separately from the Claude installation;
+keep credential handling inside the application's existing platform integrations.
+Do not paste credentials into chat or project files. See the privacy policy for
+QI's storage, retention and data-handling terms.
+
+If authentication fails, reconnect QI and check your account's tenant access. For
+build or preview failures, ask Claude to inspect the project's build results and
+application logs. Contact support if an existing platform integration is missing
+or unavailable; do not substitute credentials from your computer.
 
 ## Links and license
 
