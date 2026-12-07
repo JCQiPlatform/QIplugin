@@ -1,7 +1,5 @@
 # Qi Apps for Claude
 
-![Qi Apps](assets/logo.png)
-
 **Build secure business apps**
 
 Build secure business apps that share users and data - no coding required.
@@ -80,4 +78,4 @@ or unavailable; do not substitute credentials from your computer.
 - [Privacy policy](https://qi.dev/privacy)
 - [Terms of service](https://qi.dev/terms)
 
-This plugin's skills and assets are proprietary. Use is subject to the QI terms of service.
+This plugin's skills are proprietary. Use is subject to the QI terms of service.

@@ -13,7 +13,7 @@ teams and permissions, and shared data across your apps.
 - [qi-apps](./plugins/qi/README.md) — `./plugins/qi`
 
 Each plugin includes QI's remote MCP connection, development and requirements-review
-skills, reference guides, and brand assets. You need a QI account with access to the
+skills and reference guides. You need a QI account with access to the
 tenant you want to use. Complete QI's OAuth sign-in when prompted.
 
 ## Install
@@ -50,4 +50,4 @@ prompts, authentication, and how QI works.
 - [Privacy policy](https://qi.dev/privacy)
 - [Terms of service](https://qi.dev/terms)
 
-This plugin's skills and assets are proprietary. Use is subject to the QI terms of service.
+This plugin's skills are proprietary. Use is subject to the QI terms of service.
